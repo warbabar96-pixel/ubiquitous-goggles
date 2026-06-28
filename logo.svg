@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<rect width="100%" height="100%" fill="#081a38"/>
+<circle cx="128" cy="128" r="60" fill="#1e90ff"/>
+<circle cx="128" cy="128" r="90" fill="none" stroke="cyan" stroke-width="8"/>
+<text x="128" y="230" fill="white" text-anchor="middle" font-size="28">WAR TECH</text>
+</svg>

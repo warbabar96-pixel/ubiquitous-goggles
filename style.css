@@ -1,0 +1,61 @@
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(#020111,#091540);
+color:white;
+overflow-x:hidden;
+}
+#splash{
+position:fixed;
+inset:0;
+background:black;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+animation:hide 2s forwards;
+z-index:9999;
+}
+@keyframes hide{
+0%,90%{opacity:1;}
+100%{opacity:0;visibility:hidden;}
+}
+.logo{
+font-size:70px;
+animation:spin 4s linear infinite;
+}
+@keyframes spin{
+to{transform:rotate(360deg);}
+}
+header{text-align:center;padding:30px;}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+padding:20px;
+}
+.card{
+background:rgba(255,255,255,.08);
+padding:20px;
+border-radius:18px;
+text-align:center;
+transition:.3s;
+cursor:pointer;
+}
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px cyan;
+}
+.quiz{
+padding:30px;
+text-align:center;
+}
+button{
+padding:12px 20px;
+font-size:16px;
+}
+footer{
+text-align:center;
+padding:20px;
+}
